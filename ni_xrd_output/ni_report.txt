@@ -1,0 +1,32 @@
+NICKEL XRD REPORT  -  C:\Users\rishi\Downloads\Ni- Nioxides.xy
+Instrument 2-theta offset: +0.160 deg (sd 0.029 deg over 3 reference peaks)
+
+FCC Ni reflections (JCPDS 04-0850)
+  hkl      status           2th obs  2th corr  2th card    d corr   d card     FWHM   H/sig
+  Ni(111)  hidden under the overlap peak at 44.5 deg: not measurable
+  Ni(200)  detected          51.872    51.712    51.850    1.7663   1.7619    0.323     9.8
+  Ni(220)  detected          76.342    76.183    76.383    1.2486   1.2459    0.455     4.1
+  Ni(311)  not detected      92.799    92.639    92.939    1.0651   1.0625    0.661     1.5
+  Ni(222)  not detected      98.335    98.175    98.445    1.0193   1.0172    0.200     1.2
+
+Ni lattice parameter: raw 3.5227 A, offset-corrected 3.5325 A (bulk 3.5238 A, +0.25 %)
+  If the expansion is due to dissolved Cu (Cu-Ni alloy, Vegard): about 10 at % Cu
+  Tentative: rests on 2 Ni peaks and on the offset measured from the overlap peaks.
+Ni crystallite size (Scherrer, K = 0.9): 27.3 22.2  nm  -> mean 24.8 nm
+  Williamson-Hall is not possible: only two clean Ni reflections.
+
+Ni compounds and Cu (diagnostic positions)
+  NiO (111)        at  37.41 deg: H/sigma  1.8  ->  not detected (no peak at the expected position)
+  NiO (200)        at  43.44 deg: H/sigma  4.3  ->  not detected (no peak at the expected position)
+  NiO (220)        at  63.04 deg: H/sigma  0.0  ->  not detected
+  NiO (311)        at  75.58 deg: H/sigma  0.0  ->  not detected
+  NiO (222)        at  79.57 deg: H/sigma  0.6  ->  not detected (no peak at the expected position)
+  b-Ni(OH)2 (100)  at  33.22 deg: H/sigma  0.0  ->  not detected
+  b-Ni(OH)2 (110)  at  59.21 deg: H/sigma  0.6  ->  not detected
+  Ni3C (110)       at  39.66 deg: H/sigma  2.9  ->  not detected (no peak at the expected position)
+  Ni3C (006)       at  41.86 deg: H/sigma  0.0  ->  not detected
+  Cu (200)         at  50.59 deg: H/sigma  0.7  ->  not detected (no peak at the expected position)
+
+NiO upper limit (3 sigma): NiO/(Ni+NiO) < 21 wt % if NiO crystallites ~20 nm, < 39 wt % if ~8 nm.
+  NiO that is amorphous or only a few nm thick gives no XRD peaks at all.
+Ni share of the crystalline powder: 7.2 wt %

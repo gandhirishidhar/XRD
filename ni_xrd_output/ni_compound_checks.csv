@@ -1,0 +1,11 @@
+check,expected_2theta,fitted_2theta,height_over_sigma,p_value,verdict
+"NiO (111)",37.4097,37.6597,1.82879,0,"not detected (no peak at the expected position)"
+"NiO (200)",43.4397,43.6897,4.30182,2.63123e-14,"not detected (no peak at the expected position)"
+"NiO (220)",63.0397,63.0431,0,1,"not detected"
+"NiO (311)",75.5797,75.5719,0,1,"not detected"
+"NiO (222)",79.5697,79.8197,0.561232,0.00604054,"not detected (no peak at the expected position)"
+"b-Ni(OH)2 (100)",33.2197,33.2356,0,1,"not detected"
+"b-Ni(OH)2 (110)",59.2097,59.0022,0.645983,0.79162,"not detected"
+"Ni3C (110)",39.6597,39.4097,2.91715,0,"not detected (no peak at the expected position)"
+"Ni3C (006)",41.8597,41.9076,0,0.998535,"not detected"
+"Cu (200)",50.5897,50.3397,0.746277,0.602626,"not detected (no peak at the expected position)"

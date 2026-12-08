@@ -1,0 +1,17 @@
+phase,hkl,two_theta_card,two_theta_at_max,height_counts,S_N,decision
+Ag,(111),38.115,38.359,8094,74.5,labelled
+Ag,(200),44.299,44.571,2682,37.9,labelled
+Ag,(220),64.443,64.761,949,19.0,labelled
+Ag,(311),77.397,77.710,656,14.3,labelled
+Ag,(222),81.540,81.824,163,4.7,labelled
+Ag,(400),97.885,98.363,57,2.1,not found
+Ni,(111),44.507,44.571,NaN,NaN,labelled (overlaps Ag 200)
+Ni,(200),51.850,51.953,256,6.8,labelled
+Ni,(220),76.383,76.560,256,NaN,labelled (shoulder, set by user)
+Ni,(311),92.940,92.696,44,1.6,not found
+Ni,(222),98.450,98.363,67,2.5,not found
+NiO,(111),37.249,37.915,114,1.7,not found
+NiO,(200),43.276,43.925,44,0.9,not found
+NiO,(220),62.879,63.530,28,0.8,not found
+NiO,(311),75.416,75.995,48,1.5,not found
+NiO,(222),79.409,79.485,67,2.1,not found

@@ -1,0 +1,6 @@
+reflection,status,two_theta_card,d_card_A,two_theta_obs,two_theta_err,two_theta_corrected,d_obs_A,d_corrected_A,a_raw_A,a_corrected_A,fwhm_deg,area,height_over_sigma,p_value,scherrer_nm
+"Ni(111)","hidden under the overlap peak at 44.5 deg: not measurable",44.497,2.03447,,,,,,,,,,,,
+"Ni(200)","detected",51.8505,1.7619,51.8717,0.00988667,51.712,1.76123,1.76629,3.52245,3.53258,0.323192,58.441,9.8427,0,27.3336
+"Ni(220)","detected",76.3829,1.24585,76.3424,0.0309371,76.1827,1.24641,1.24863,3.52538,3.53165,0.454941,38.7946,4.06892,1.22125e-14,22.2118
+"Ni(311)","not detected (no peak at the expected position)",92.9395,1.06247,92.7992,0.061906,92.6395,1.0637,1.06512,3.52791,3.5326,0.660619,22.2145,1.46393,0.000129505,
+"Ni(222)","not detected",98.4445,1.01723,98.335,0.0284343,98.1753,1.01807,1.0193,3.52671,3.53097,0.200198,9.48331,1.21674,0.249261,
